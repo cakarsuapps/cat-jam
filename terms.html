@@ -4,45 +4,177 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cat Jam 3D – Terms of Use</title>
+<script>
+(function () {
+  try {
+    var page = "terms";
+    var S = {"ar":"ar","ca":"ca","cs":"cs","da":"da","de":"de","el":"el","en":"en","es":"es","fi":"fi","fr":"fr","he":"he","hi":"hi","hr":"hr","hu":"hu","id":"id","it":"it","ja":"ja","ko":"ko","ms":"ms","nb":"nb","nl":"nl","pl":"pl","pt-br":"pt-BR","ro":"ro","ru":"ru","sk":"sk","sl":"sl","sv":"sv","th":"th","tr":"tr","uk":"uk","vi":"vi","zh-hans":"zh-Hans","zh-hant":"zh-Hant"};
+    function pick(tag) {
+      var t = String(tag || "").toLowerCase().replace(/_/g, "-");
+      if (!t) return null;
+      if (S[t]) return S[t];
+      var p = t.split("-")[0];
+      if (p === "zh") return /-(hant|tw|hk|mo)(-|$)/.test(t) ? "zh-Hant" : "zh-Hans";
+      if (p === "pt") return "pt-BR";
+      if (p === "no" || p === "nn" || p === "nb") return "nb";
+      if (p === "iw") return "he";
+      if (p === "in") return "id";
+      return S[p] || null;
+    }
+    function go(code) {
+      if (code && code !== "en") location.replace(page + "-" + code + ".html" + location.hash);
+    }
+    var m = /[?&]lang=([^&#]*)/i.exec(location.search);
+    if (m) {
+      var forced = pick(decodeURIComponent(m[1]));
+      if (forced) { go(forced); return; }
+    }
+    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    for (var i = 0; i < langs.length; i++) {
+      var c = pick(langs[i]);
+      if (c) { go(c); return; }
+    }
+  } catch (e) {}
+})();
+</script>
+<link rel="alternate" hreflang="ar" href="https://cakarsuapps.github.io/cat-jam/terms-ar.html">
+<link rel="alternate" hreflang="ca" href="https://cakarsuapps.github.io/cat-jam/terms-ca.html">
+<link rel="alternate" hreflang="cs" href="https://cakarsuapps.github.io/cat-jam/terms-cs.html">
+<link rel="alternate" hreflang="da" href="https://cakarsuapps.github.io/cat-jam/terms-da.html">
+<link rel="alternate" hreflang="de" href="https://cakarsuapps.github.io/cat-jam/terms-de.html">
+<link rel="alternate" hreflang="el" href="https://cakarsuapps.github.io/cat-jam/terms-el.html">
+<link rel="alternate" hreflang="en" href="https://cakarsuapps.github.io/cat-jam/terms.html">
+<link rel="alternate" hreflang="es" href="https://cakarsuapps.github.io/cat-jam/terms-es.html">
+<link rel="alternate" hreflang="fi" href="https://cakarsuapps.github.io/cat-jam/terms-fi.html">
+<link rel="alternate" hreflang="fr" href="https://cakarsuapps.github.io/cat-jam/terms-fr.html">
+<link rel="alternate" hreflang="he" href="https://cakarsuapps.github.io/cat-jam/terms-he.html">
+<link rel="alternate" hreflang="hi" href="https://cakarsuapps.github.io/cat-jam/terms-hi.html">
+<link rel="alternate" hreflang="hr" href="https://cakarsuapps.github.io/cat-jam/terms-hr.html">
+<link rel="alternate" hreflang="hu" href="https://cakarsuapps.github.io/cat-jam/terms-hu.html">
+<link rel="alternate" hreflang="id" href="https://cakarsuapps.github.io/cat-jam/terms-id.html">
+<link rel="alternate" hreflang="it" href="https://cakarsuapps.github.io/cat-jam/terms-it.html">
+<link rel="alternate" hreflang="ja" href="https://cakarsuapps.github.io/cat-jam/terms-ja.html">
+<link rel="alternate" hreflang="ko" href="https://cakarsuapps.github.io/cat-jam/terms-ko.html">
+<link rel="alternate" hreflang="ms" href="https://cakarsuapps.github.io/cat-jam/terms-ms.html">
+<link rel="alternate" hreflang="nb" href="https://cakarsuapps.github.io/cat-jam/terms-nb.html">
+<link rel="alternate" hreflang="nl" href="https://cakarsuapps.github.io/cat-jam/terms-nl.html">
+<link rel="alternate" hreflang="pl" href="https://cakarsuapps.github.io/cat-jam/terms-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://cakarsuapps.github.io/cat-jam/terms-pt-BR.html">
+<link rel="alternate" hreflang="ro" href="https://cakarsuapps.github.io/cat-jam/terms-ro.html">
+<link rel="alternate" hreflang="ru" href="https://cakarsuapps.github.io/cat-jam/terms-ru.html">
+<link rel="alternate" hreflang="sk" href="https://cakarsuapps.github.io/cat-jam/terms-sk.html">
+<link rel="alternate" hreflang="sl" href="https://cakarsuapps.github.io/cat-jam/terms-sl.html">
+<link rel="alternate" hreflang="sv" href="https://cakarsuapps.github.io/cat-jam/terms-sv.html">
+<link rel="alternate" hreflang="th" href="https://cakarsuapps.github.io/cat-jam/terms-th.html">
+<link rel="alternate" hreflang="tr" href="https://cakarsuapps.github.io/cat-jam/terms-tr.html">
+<link rel="alternate" hreflang="uk" href="https://cakarsuapps.github.io/cat-jam/terms-uk.html">
+<link rel="alternate" hreflang="vi" href="https://cakarsuapps.github.io/cat-jam/terms-vi.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://cakarsuapps.github.io/cat-jam/terms-zh-Hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://cakarsuapps.github.io/cat-jam/terms-zh-Hant.html">
+<link rel="alternate" hreflang="x-default" href="https://cakarsuapps.github.io/cat-jam/terms.html">
 <style>
 :root { --bg: #fff8ef; --text: #3a2e39; --muted: #7a6a78; --accent: #d9622b; --line: #f0dfcf; }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #1b1619; --text: #f1e9ee; --muted: #b3a3ad; --accent: #ffa36e; --line: #352b31; }
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: break-word; }
+:lang(ja) { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+:lang(ko) { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif; }
+:lang(zh-Hans) { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+:lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+:lang(th) { font-family: -apple-system, BlinkMacSystemFont, Thonburi, "Leelawadee UI", Tahoma, "Noto Sans Thai", sans-serif; }
+:lang(hi) { font-family: -apple-system, BlinkMacSystemFont, "Kohinoor Devanagari", "Devanagari Sangam MN", "Nirmala UI", Mangal, "Noto Sans Devanagari", sans-serif; }
+:lang(ar) { font-family: -apple-system, BlinkMacSystemFont, "SF Arabic", "Geeza Pro", "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif; }
+:lang(he) { font-family: -apple-system, BlinkMacSystemFont, "SF Hebrew", "Arial Hebrew", "Segoe UI", Arial, "Noto Sans Hebrew", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
 h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 4px; }
 h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
-.meta, .lang { color: var(--muted); font-size: 0.9rem; }
-.lang { text-align: right; margin: 0 0 12px; }
+.meta, .lang, .note { color: var(--muted); font-size: 0.9rem; }
+.note { font-style: italic; }
+:lang(ja) .note, :lang(ko) .note, :lang(zh-Hans) .note, :lang(zh-Hant) .note, :lang(th) .note, :lang(hi) .note, :lang(ar) .note, :lang(he) .note { font-style: normal; }
+.lang { text-align: end; margin: 0 0 16px; }
+.lang summary { cursor: pointer; display: inline-block; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; list-style: none; }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary::after { content: " \25BE"; }
+.lang[open] summary::after { content: " \25B4"; }
+.lang ul { list-style: none; margin: 8px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 14px; line-height: 1.8; }
+.lang li { margin: 0; }
 a { color: var(--accent); }
+main > ul { padding-inline-start: 1.2rem; padding-inline-end: 0; }
 </style>
 </head>
 <body>
 <main>
-<p class="lang"><strong>English</strong> · <a href="terms-tr.html" lang="tr">Türkçe</a></p>
+<details class="lang"><summary>Language: <span lang="en">English</span></summary>
+<nav aria-label="Language"><ul>
+<li><a href="terms-ar.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></li>
+<li><a href="terms-ca.html" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="terms-cs.html" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="terms-da.html" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="terms-de.html" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="terms-el.html" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><strong lang="en" aria-current="page">English</strong></li>
+<li><a href="terms-es.html" hreflang="es" lang="es">Español</a></li>
+<li><a href="terms-fi.html" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="terms-fr.html" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="terms-he.html" hreflang="he" lang="he" dir="rtl">עברית</a></li>
+<li><a href="terms-hi.html" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="terms-hr.html" hreflang="hr" lang="hr">Hrvatski</a></li>
+<li><a href="terms-hu.html" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="terms-id.html" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="terms-it.html" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="terms-ja.html" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="terms-ko.html" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="terms-ms.html" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="terms-nb.html" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="terms-nl.html" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="terms-pl.html" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="terms-pt-BR.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="terms-ro.html" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="terms-ru.html" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="terms-sk.html" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="terms-sl.html" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="terms-sv.html" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="terms-th.html" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="terms-tr.html" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="terms-uk.html" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="terms-vi.html" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="terms-zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+<li><a href="terms-zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+</ul></nav>
+</details>
 <h1>Cat Jam 3D – Terms of Use</h1>
 <p class="meta">Effective date: 18 December 2026</p>
 <p>These terms apply when you download or play Cat Jam 3D ("the game"), made by its developer ("we"). By playing, you agree to them. On iPhone, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard End User License Agreement</a> also applies; on Android, the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>. Where these terms and the store's terms differ, the store's terms prevail.</p>
+
 <h2>1. Your licence</h2>
 <p>We give you a personal, non-exclusive, non-transferable licence to play the game on devices you own or control, for your own non-commercial use. You may not copy, sell, modify or reverse engineer the game, or use cheats, bots or tools that change how it works.</p>
+
 <h2>2. Pati Coins, lives and other items</h2>
 <p>Pati Coins, lives, unlimited-life time, boosters, themes and other in-game items are part of the game. They have no money value, cannot be exchanged for money and cannot be transferred. The game has no account: they are kept only on the device the game is installed on and are lost if the game is deleted, the device is reset or replaced, or the app's data is cleared. Permanent purchases (No Ads, themes, the scarf) and an ad-free period that is still running can be restored with the same Apple ID or Google account using "Restore purchases" in the shop.</p>
+
 <h2>3. Purchases</h2>
 <p>Purchases are made through the App Store or Google Play and follow their payment and refund rules; refund requests go to the store. Ad-free periods (7 days or 3 months) are one-time purchases and do not renew automatically. Prices are shown in the game before you buy. Real-money purchases may not be available on every platform.</p>
+
 <h2>4. Ads</h2>
 <p>The game shows ads, including optional videos that give a reward. Ad content comes from Google AdMob and its partners, not from us.</p>
+
 <h2>5. Sharing</h2>
 <p>If you share a challenge code or a puzzle you built, do not include anything offensive or anyone's personal information in your player name. People you share with can see the puzzle, your moves and your player name.</p>
+
 <h2>6. Changes to the game</h2>
 <p>We may update the game, change or end events, levels and items, or stop offering the game. We will try to give notice in the game or on this page before important changes.</p>
+
 <h2>7. Disclaimer</h2>
 <p>The game is provided "as is". To the extent the law allows, we are not liable for indirect or incidental damages, or for the loss of in-game items. Nothing in these terms limits rights you have under consumer law where you live.</p>
+
 <h2>8. Privacy</h2>
 <p>How the game uses information is explained in the <a href="privacy.html?lang=en">Privacy Policy</a>.</p>
+
 <h2>9. Law</h2>
 <p>These terms are governed by the laws of the Republic of Türkiye, without affecting the mandatory consumer protections of your country of residence.</p>
+
 <h2>10. Changes and contact</h2>
 <p>We may update these terms; the effective date above changes when we do. Questions: <a href="mailto:cankrs@gmail.com">cankrs@gmail.com</a></p>
 </main>
